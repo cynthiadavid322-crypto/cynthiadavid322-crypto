@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi world ✋
 
-<!--
-**cynthiadavid322-crypto/cynthiadavid322-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Welcome to my portfolio.... I am a beginner full stack web developer, passionate about building responsive, user-friendly and accessbile websites that are both beautiful and functional.😃
 
-Here are some ideas to get you started:
+## 👱‍♀️ About Me 
+Im `Cynthia`, a creative problem solver that loves transforming ideas into experiences. I focus on creating web designs using modern and accessible tools such as:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+-HTML AND CSS3
+
+-GIT AND GITHUB
+
+-JAVASCRIPT
+
+## My Goals 🍀
+* Finish a personal portfolio website
+
+* Build five mini projects using js
+
+* Start contributing to beginner-friendly open-source projects
+
+## My Projects🧰
+|Projects|Description|Tech|
+|--------|-----------|----|
+|[Portfolio website]|(https://github.com/cynthiadavid322-crypto/portfolio-site)|A persional site to showcase my work|
+|[To-Do App|(https://github.com/cynthiadavid322-crypto/todo-app|A simple to-do list with local storage|
+|[Resume page]|(https://github.com/cynthiadavid322-crypto/resume)|A resume styles as a website|
+
+
+
+
+
+
